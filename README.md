@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Dobuzi in Seoul
 - 👀 I’m interested in Vision Processing, NLP and Self-Driving Car
-- 🌱 I’m working for Hyundai Motor Company (ADAS Design)
+- 🌱 I’m working for Hyundai Motor Company (ADAS Dev)
 - 💞️ I’m AI Master certificated by Hyundai Motor Company
 
 <!---
