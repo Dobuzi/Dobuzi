@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @Dobuzi in Seoul
-- 👀 I’m interested in Vision Processing, NLP and Self-Driving Car
-- 🌱 I’m working for Hyundai Motor Company (ADAS Dev)
-- 💞️ I’m AI Master certificated by Hyundai Motor Company
+- 👀 I’m interested in AI and Robots.
+- 🌱 I’m working on App Dev as a hobby.
 
 <!---
 Dobuzi/Dobuzi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
